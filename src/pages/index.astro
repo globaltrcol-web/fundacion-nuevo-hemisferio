@@ -1,0 +1,112 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PrensaCard from '../components/PrensaCard.astro';
+import sitio from '../data/sitio.json';
+import inicio from '../data/inicio.json';
+import cron from '../data/cronologia.json';
+
+const proyectos = (await getCollection('proyectos')).sort((a, b) => a.data.orden - b.data.orden).slice(0, 3);
+const notas = (await getCollection('prensa')).sort((a, b) =>
+  Number(b.data.destacada) - Number(a.data.destacada) || (b.data.fecha?.getTime() ?? 0) - (a.data.fecha?.getTime() ?? 0));
+const nota = notas[0];
+const [f1, f2, f3, ...resto] = inicio.galeria;
+---
+<Base actual="inicio">
+  <section class="hero">
+    <div class="hero__in">
+      <div class="hero__txt">
+        <h1>{sitio.lema}</h1>
+        <p class="hero__lead">{inicio.hero_texto}</p>
+        <p class="hero__desc">{sitio.descripcion}</p>
+        <div class="botones">
+          <a class="btn btn--oro" href="/proyectos/">{inicio.boton_principal}</a>
+          <a class="btn btn--linea" href="/contacto/">{inicio.boton_secundario}</a>
+        </div>
+      </div>
+      <div class="hero__brujula" aria-hidden="true">
+        <img src="/brujula.svg" alt="" width="420" height="420" fetchpriority="high" />
+      </div>
+    </div>
+  </section>
+
+  <div class="tira">
+    {[f1, f2, f3].map((f, i) => f && (
+      <figure class={`tira__f tira__f--${i + 1}`}><img src={f.imagen} alt={f.alt} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" /></figure>
+    ))}
+  </div>
+
+  <section class="seccion cifras" aria-label="La Fundación en cifras">
+    <dl class="cifras__lista">
+      {inicio.cifras.map((c) => (
+        <div><dt>{c.valor}</dt><dd>{c.texto}</dd></div>
+      ))}
+    </dl>
+  </section>
+
+  <section class="seccion">
+    <div class="ancho">
+      <header class="seccion__cab">
+        <h2>Lo que hacemos</h2>
+        <p>Acompañamos a los maestros del campo y a sus estudiantes, con herramientas, reconocimiento y cariño.</p>
+      </header>
+      <div class="hacemos">
+        {proyectos.map((p, i) => (
+          <article class={`hacer ${i === 0 ? 'hacer--grande' : ''}`}>
+            {p.data.imagen && <img src={p.data.imagen} alt={p.data.imagen_alt ?? ''} loading="lazy" decoding="async" />}
+            <div>
+              <h3>{p.data.titulo}</h3>
+              <p>{p.data.resumen}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+      <p class="mas"><a href="/proyectos/">Ver todo lo que hacemos</a></p>
+    </div>
+  </section>
+
+  <section class="seccion seccion--azul">
+    <div class="ancho">
+      <header class="seccion__cab">
+        <h2>Camino recorrido</h2>
+        <p>Desde 2010 hasta hoy.</p>
+      </header>
+      <ol class="camino">
+        {cron.hitos.map((h) => (
+          <li><span class="camino__anio">{h.anio}</span><div><h3>{h.titulo}</h3><p>{h.texto}</p></div></li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {resto.length > 0 && (
+    <section class="seccion seccion--poco">
+      <div class="ancho galeria">
+        {resto.map((f) => <figure><img src={f.imagen} alt={f.alt} loading="lazy" decoding="async" /></figure>)}
+      </div>
+    </section>
+  )}
+
+  {nota && (
+    <section class="seccion">
+      <div class="ancho">
+        <header class="seccion__cab"><h2>Última nota de prensa</h2></header>
+        <PrensaCard nota={nota} />
+        <p class="mas"><a href="/prensa/">Ver todas las notas</a></p>
+      </div>
+    </section>
+  )}
+
+  <section class="ayuda">
+    <div class="ancho ayuda__in">
+      <div>
+        <h2>{inicio.ayuda_titulo}</h2>
+        <p>{inicio.ayuda_texto}</p>
+      </div>
+      <div class="botones">
+        <a class="btn btn--oro" href={`mailto:${sitio.correo}`}>Escribir a la Fundación</a>
+        <a class="btn btn--linea" href={sitio.facebook} target="_blank" rel="noopener">Síguenos en Facebook</a>
+      </div>
+    </div>
+  </section>
+</Base>

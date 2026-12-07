@@ -1,0 +1,51 @@
+{
+  "hero_texto": "Desde 2011 acompañamos a maestros y niños del campo en el Valle del Cauca y el Cauca, y seguimos haciéndolo hoy: en 2026 entregamos 211 aguinaldos escolares.",
+  "boton_principal": "Lo que hacemos",
+  "boton_secundario": "Escríbenos",
+  "cifras": [
+    {
+      "valor": "2011",
+      "texto": "nace la Fundación en Cali, tras un año de trabajo en el campo"
+    },
+    {
+      "valor": "10",
+      "texto": "escuelas rurales de Dagua acompañadas desde el primer día"
+    },
+    {
+      "valor": "7",
+      "texto": "municipios del Valle y el Cauca con maestros participantes en 2016"
+    },
+    {
+      "valor": "211",
+      "texto": "aguinaldos escolares entregados en 2026 a niños de 5 y 6 años"
+    }
+  ],
+  "galeria": [
+    {
+      "imagen": "/img/colegios/colegio-07.webp",
+      "alt": "Estudiantes y un maestro posan frente a su escuela rural"
+    },
+    {
+      "imagen": "/img/colegios/colegio-12.webp",
+      "alt": "Una niña colorea una lámina sobre valores"
+    },
+    {
+      "imagen": "/img/colegios/colegio-18.webp",
+      "alt": "Niños trabajan en la huerta de su escuela"
+    },
+    {
+      "imagen": "/img/fundacion/fundacion-01.webp",
+      "alt": "Encuentro de maestros y miembros de la Fundación"
+    },
+    {
+      "imagen": "/img/colegios/colegio-06.webp",
+      "alt": "Grupo de niños sonrientes en el corredor de su escuela"
+    },
+    {
+      "imagen": "/img/colegios/colegio-04.webp",
+      "alt": "Estudiantes organizan libros para la biblioteca"
+    }
+  ],
+  "ayuda_titulo": "Ayudemos",
+  "ayuda_texto": "Para 2027 abrimos cupo para 15 maestras de escuelas públicas del Cauca y el Valle del Cauca, y cada una llega con hasta 30 estudiantes. No podemos hacerlo todo, pero con tu tiempo, tu imaginación o tu apoyo podemos hacer más. Escríbenos y cuéntanos cómo quieres acompañar a una escuela cercana."
+}

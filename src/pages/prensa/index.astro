@@ -1,0 +1,14 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PrensaCard from '../../components/PrensaCard.astro';
+const notas = (await getCollection('prensa')).sort((a, b) => (b.data.fecha?.getTime() ?? 0) - (a.data.fecha?.getTime() ?? 0));
+---
+<Base titulo="Notas de prensa" descripcion="Noticias, columnas y comunicados de la Fundación Nuevo Hemisferio." actual="prensa">
+  <section class="pagina-cab pagina-cab--simple">
+    <div class="ancho"><h1>Notas de prensa</h1><p class="lead">Noticias, columnas y comunicados sobre la Fundación.</p></div>
+  </section>
+  <section class="seccion">
+    <div class="ancho notas">{notas.map((n) => <PrensaCard nota={n} />)}</div>
+  </section>
+</Base>

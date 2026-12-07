@@ -1,0 +1,51 @@
+{
+  "intro": "La Fundación Nuevo Hemisferio es una organización sin ánimo de lucro nacida el 1 de febrero de 2011 en Santiago de Cali, impulsada por Gonzalo Concha. Está formada por ciudadanos voluntarios que acompañan la educación rural, con especial atención a los maestros que recorren largas distancias para llegar a sus escuelas.",
+  "razon_titulo": "Por qué la educación rural",
+  "razon_texto": "Los niños del campo son la base del futuro alimentario del país. Queremos que, al crecer, amen la tierra y quieran seguir el camino del campo, en lugar de engrosar los cinturones de miseria de las grandes ciudades. Por eso acompañamos y estimulamos a sus maestros: cuando un maestro no pierde el amor por su profesión, mejora la calidad de la educación que reciben sus alumnos.",
+  "mision": "Acompañar solidariamente la educación rural en el Valle del Cauca y el Cauca, compartiendo herramientas pedagógicas con los maestros y apoyando a los niños y a sus comunidades.",
+  "vision": "Una sociedad civil organizada que, desde la educación, logra que el difícil origen de un niño no sea necesariamente su destino.",
+  "valores": [
+    {
+      "titulo": "Solidaridad",
+      "texto": "Acompañamos a las personas y comunidades en estado de vulnerabilidad."
+    },
+    {
+      "titulo": "Voluntariado",
+      "texto": "Trabajamos sin interés económico, político, comercial, religioso, racial ni sindical."
+    },
+    {
+      "titulo": "Inclusión",
+      "texto": "Sin distingo de credo, raza, política partidista ni condición social."
+    },
+    {
+      "titulo": "Honestidad",
+      "texto": "Con los niños hablamos de principios y valores, como la honestidad frente a la corrupción."
+    },
+    {
+      "titulo": "Educación feliz",
+      "texto": "Buscamos una educación cada día más humanizada, pertinente, incluyente y divertida."
+    }
+  ],
+  "fundador_nombre": "Gonzalo Concha",
+  "fundador_cargo": "Director General",
+  "fundador_texto": "Durante años participó activamente en la Patrulla Naval, con la vocación de servicio que siempre lo ha caracterizado. En 2011 decidió tomar un rumbo distinto: llevar su acompañamiento al fortalecimiento de la educación en el área rural. Hoy sigue al frente de la Fundación.",
+  "fundador_cita": "La educación, como eje transversal a todo proceso humano, es la única alternativa que hace posible que el difícil origen de un niño no sea necesariamente su destino.",
+  "fundador_imagen": "/img/fundador/fundador-retrato.webp",
+  "fundador_alt": "Gonzalo Concha, fundador y Director General de la Fundación",
+  "fotos": [
+    {
+      "imagen": "/img/fundacion/fundacion-03.webp",
+      "alt": "Estudiantes y miembros de la Fundación en una visita a una escuela rural"
+    },
+    {
+      "imagen": "/img/fundacion/fundacion-07.webp",
+      "alt": "Un integrante de la Fundación con la camiseta institucional conversa con estudiantes"
+    },
+    {
+      "imagen": "/img/fundacion/fundacion-18.webp",
+      "alt": "Gonzalo Concha, de traje a la derecha, en una celebración navideña de la Fundación"
+    }
+  ],
+  "cabecera_imagen": "/img/fundador/fundador-01.webp",
+  "cabecera_alt": "Gonzalo Concha, de camisa roja a la izquierda, en una reunión de trabajo con maestros"
+}
