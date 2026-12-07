@@ -1,0 +1,173 @@
+# Pages CMS · Fundación Nuevo Hemisferio
+# Edita textos, fotos y notas de prensa sin tocar el código.
+
+media:
+  - name: imagenes
+    label: Fotos e imágenes
+    input: public/img
+    output: /img
+    categories: [image]
+    extensions: [webp, jpg, jpeg, png, svg]
+
+content:
+  - name: sitio
+    label: Datos generales y contacto
+    type: file
+    path: src/data/sitio.json
+    format: json
+    fields:
+      - { name: nombre, label: Nombre de la Fundación, type: string }
+      - { name: lema, label: Lema (aparece grande en el inicio), type: string }
+      - { name: descripcion, label: Descripción institucional, type: text }
+      - { name: bio_corta, label: Frase corta de presentación, type: text }
+      - { name: ciudad, label: Ciudad, type: string }
+      - { name: correo, label: Correo electrónico, type: string }
+      - { name: facebook, label: Enlace de Facebook, type: string }
+      - { name: telefono, label: Teléfono (déjalo vacío para ocultarlo), type: string }
+      - { name: direccion, label: Dirección (déjala vacía para ocultarla), type: string }
+      - { name: youtube, label: Enlace de YouTube (vacío = oculto), type: string }
+
+  - name: inicio
+    label: Página de inicio
+    type: file
+    path: src/data/inicio.json
+    format: json
+    fields:
+      - { name: hero_texto, label: Texto destacado bajo el lema (actualízalo cada año), type: text }
+      - { name: boton_principal, label: Botón principal, type: string }
+      - { name: boton_secundario, label: Botón secundario, type: string }
+      - name: cifras
+        label: Cifras destacadas (recomendado 4)
+        type: object
+        list: true
+        fields:
+          - { name: valor, label: Número o año, type: string }
+          - { name: texto, label: Descripción, type: string }
+      - name: galeria
+        label: Fotos del inicio (las 3 primeras van arriba; las demás, en la galería)
+        type: object
+        list: true
+        fields:
+          - { name: imagen, label: Foto, type: image }
+          - { name: alt, label: Descripción de la foto (para accesibilidad), type: string }
+      - { name: ayuda_titulo, label: Título de la sección «Ayudemos», type: string }
+      - { name: ayuda_texto, label: Texto de la sección «Ayudemos», type: text }
+
+  - name: quienes_somos
+    label: Quiénes somos (textos)
+    type: file
+    path: src/data/quienes-somos.json
+    format: json
+    fields:
+      - { name: intro, label: Introducción, type: text }
+      - { name: razon_titulo, label: Título «Por qué la educación rural», type: string }
+      - { name: razon_texto, label: Texto «Por qué la educación rural», type: text }
+      - { name: mision, label: Misión, type: text }
+      - { name: vision, label: Visión, type: text }
+      - name: valores
+        label: Valores
+        type: object
+        list: true
+        fields:
+          - { name: titulo, label: Valor, type: string }
+          - { name: texto, label: Explicación, type: text }
+      - { name: cabecera_imagen, label: Foto grande de la parte superior, type: image }
+      - { name: cabecera_alt, label: Descripción de la foto grande, type: string }
+      - { name: fundador_nombre, label: Nombre del fundador, type: string }
+      - { name: fundador_cargo, label: Cargo, type: string }
+      - { name: fundador_texto, label: Breve perfil, type: text }
+      - { name: fundador_cita, label: Cita destacada, type: text }
+      - { name: fundador_imagen, label: Retrato del fundador, type: image }
+      - { name: fundador_alt, label: Descripción de la foto, type: string }
+      - name: fotos
+        label: Fotos de la sección «Breve historia»
+        type: object
+        list: true
+        fields:
+          - { name: imagen, label: Foto, type: image }
+          - { name: alt, label: Descripción de la foto, type: string }
+
+  - name: historia
+    label: Quiénes somos · Breve historia (texto largo)
+    type: collection
+    path: src/content/paginas
+    format: yaml-frontmatter
+    filename: "{primary}.md"
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - { name: subtitulo, label: Autor y fecha del texto, type: string }
+      - { name: firma, label: Firma, type: string }
+      - { name: body, label: Texto, type: rich-text }
+    view:
+      fields: [titulo]
+      primary: titulo
+
+  - name: fundadores
+    label: Quiénes somos · Fundadores
+    type: file
+    path: src/data/fundadores.json
+    format: json
+    fields:
+      - { name: mostrar, label: Mostrar la lista en la web, type: boolean }
+      - { name: titulo, label: Título de la sección, type: string }
+      - { name: nombres, label: Nombres de los fundadores, type: string, list: true }
+
+  - name: cronologia
+    label: Camino recorrido (línea de tiempo)
+    type: file
+    path: src/data/cronologia.json
+    format: json
+    fields:
+      - name: hitos
+        label: Hitos (en orden, de más antiguo a más reciente)
+        type: object
+        list: true
+        fields:
+          - { name: anio, label: Año (o «Hoy»), type: string }
+          - { name: titulo, label: Título, type: string }
+          - { name: texto, label: Descripción, type: text }
+
+  - name: proyectos
+    label: Qué hacemos (proyectos)
+    type: collection
+    path: src/content/proyectos
+    format: yaml-frontmatter
+    filename: "{primary}.md"
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: resumen, label: Resumen corto, type: text, required: true }
+      - { name: imagen, label: Foto, type: image }
+      - { name: imagen_alt, label: Descripción de la foto, type: string }
+      - { name: orden, label: Orden (1 aparece primero), type: number }
+      - { name: body, label: Descripción completa, type: rich-text }
+    view:
+      fields: [titulo, orden]
+      primary: titulo
+      sort: [orden]
+      default:
+        sort: orden
+        order: asc
+
+  - name: prensa
+    label: Notas de prensa
+    type: collection
+    path: src/content/prensa
+    format: yaml-frontmatter
+    filename: "{primary}.md"
+    fields:
+      - { name: titulo, label: Titular, type: string, required: true }
+      - { name: fecha, label: Fecha de publicación, type: date }
+      - { name: medio, label: Medio o fuente (El País, Facebook, etc.), type: string }
+      - { name: autor, label: Autor, type: string }
+      - { name: enlace, label: Enlace a la nota original (opcional), type: string }
+      - { name: resumen, label: Resumen (aparece en las tarjetas), type: text, required: true }
+      - { name: imagen, label: Imagen (opcional), type: image }
+      - { name: destacada, label: Destacar en el inicio, type: boolean, default: false }
+      - { name: body, label: Texto de la nota, type: rich-text }
+    view:
+      fields: [titulo, fecha, medio, destacada]
+      primary: titulo
+      sort: [fecha]
+      default:
+        sort: fecha
+        order: desc
