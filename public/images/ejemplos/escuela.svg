@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#fdf2d0"/></linearGradient></defs><rect width="1200" height="750" fill="url(#s)"/>
+<circle cx="980" cy="170" r="70" fill="#ffd966"/>
+<path d="M0 470 Q250 360 520 450 T1200 420 V750 H0Z" fill="#7fb77e"/>
+<path d="M0 560 Q300 470 620 550 T1200 520 V750 H0Z" fill="#4f9150"/>
+<rect x="400" y="380" width="360" height="190" fill="#f3e5c3"/>
+<polygon points="380,385 580,285 780,385" fill="#b5483a"/>
+<rect x="555" y="470" width="50" height="100" fill="#6b3e26"/>
+<rect x="440" y="430" width="70" height="60" fill="#7ab3d6" stroke="#6b3e26" stroke-width="6"/>
+<rect x="650" y="430" width="70" height="60" fill="#7ab3d6" stroke="#6b3e26" stroke-width="6"/>
+<rect x="840" y="300" width="8" height="270" fill="#5a4630"/>
+<rect x="848" y="305" width="90" height="20" fill="#f7c600"/><rect x="848" y="325" width="90" height="20" fill="#1c4aa0"/><rect x="848" y="345" width="90" height="20" fill="#cc2b2b"/>
+<g fill="#2f6b3a"><circle cx="250" cy="500" r="55"/><circle cx="1010" cy="520" r="60"/></g>
+<g fill="#5a4630"><rect x="244" y="520" width="12" height="60"/><rect x="1004" y="540" width="12" height="60"/></g></svg>

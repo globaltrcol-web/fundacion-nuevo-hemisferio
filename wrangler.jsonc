@@ -1,6 +1,6 @@
 {
-  "name": "fundacion-nuevo-hemisferio",
-  "compatibility_date": "2026-12-01",
+  "name": "blog-gonzalo",
+  "compatibility_date": "2025-01-01",
   "assets": {
     "directory": "./dist"
   }

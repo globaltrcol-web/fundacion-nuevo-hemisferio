@@ -1,0 +1,15 @@
+{
+  "nombre": "Gonzalo Emilio Concha Tovar",
+  "nombreCompleto": "Gonzalo Emilio Concha Tovar",
+  "titular": "Columnas de opinión sobre educación, solidaridad y ciudadanía",
+  "cargo": "Fundador y Director General · Fundación Nuevo Hemisferio",
+  "foto": "/images/gonzalo/retrato.jpg",
+  "fotoAlt": "Retrato de Gonzalo Emilio Concha Tovar",
+  "fotoPosicion": "66% 25%",
+  "biografia": "Gonzalo Concha impulsó en Santiago de Cali, el 1 de febrero de 2011, la Fundación Nuevo Hemisferio, organización sin ánimo de lucro que acompaña de manera voluntaria y solidaria la educación en escuelas rurales y urbanas del Valle del Cauca y el Cauca. Tras años de servicio en la Patrulla Naval, decidió enfocar su acompañamiento en el fortalecimiento de la educación. Sus columnas reflexionan sobre la escuela, el magisterio y el papel de la sociedad civil en la construcción de país.",
+  "frase": "No lo podemos hacer todo; pero hacemos todo lo que podemos.",
+  "redes": [
+    { "etiqueta": "Fundación en Facebook", "url": "https://www.facebook.com/fundacion.nuevohemisferio/" },
+    { "etiqueta": "Bitácora de la Fundación", "url": "http://fundacionnuevohemisferio.blogspot.com/" }
+  ]
+}

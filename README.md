@@ -1,20 +1,8 @@
-# Fundación Nuevo Hemisferio · sitio web
+# Blog de Gonzalo Concha
+Astro + Tailwind, 100 % estático. Contenido en `src/content/columnas/*.md` y `src/data/perfil.json`, editable con Pages CMS (`.pages.yml`).
 
-Sitio estático (Astro) en Cloudflare Pages, editable con Pages CMS. Sin bases de datos ni pagos.
+    npm install
+    npm run dev      # http://localhost:4321
+    npm run build    # genera /dist
 
-## Publicar en 3 pasos
-1. **GitHub:** crea un repositorio y sube el contenido de esta carpeta.
-2. **Cloudflare Pages:** conecta el repositorio. Framework Astro, comando `npm run build`, carpeta `dist`.
-3. **Pages CMS:** entra en app.pagescms.org con GitHub y elige el repositorio.
-
-## Qué se edita dónde
-- `src/data/*.json`: textos de inicio, quiénes somos, contacto, fundadores y línea de tiempo.
-- `src/content/prensa`, `proyectos`, `paginas`: textos largos en Markdown.
-- `public/img`: fotos (en WebP; el CMS también acepta JPG y PNG).
-- `.pages.yml`: define lo que aparece en el CMS.
-
-## Desarrollo local (opcional)
-```
-npm install
-npm run dev
-```
+Cloudflare Pages: build `npm run build`, salida `dist`, variable `NODE_VERSION=20`.

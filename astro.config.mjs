@@ -1,8 +1,9 @@
 import { defineConfig } from 'astro/config';
+import tailwind from '@astrojs/tailwind';
 
-// Sitio 100% estático. Cloudflare Pages: comando "npm run build", carpeta "dist".
+// Cambia "site" por tu dominio *.pages.dev (o dominio propio) cuando lo conozcas.
 export default defineConfig({
+  site: 'https://blog-gonzalo.pages.dev',
   output: 'static',
-  compressHTML: true,
-  build: { inlineStylesheets: 'auto' },
+  integrations: [tailwind()],
 });
